@@ -1,0 +1,49 @@
+data:
+  plain_path: data/plain.txt
+  noise_files:
+    - data/cipher_01.txt
+    - data/cipher_02.txt
+    - data/cipher_03.txt
+    - data/cipher_04.txt
+  max_lines: 1200
+  seed: 42
+
+decryption:
+  model_type: lstm
+  checkpoint_path: outputs/checkpoints/task1_lstm.pt
+  hf_repo_id: "digantasen/inlp-assignment3-models"
+  hf_filename: task1_lstm.pt
+  seq_len: 192
+  infer_stride: 128
+
+language_models:
+  ssm:
+    enabled: true
+    type: ssm
+    checkpoint_path: outputs/checkpoints/task2_ssm.pt
+    hf_repo_id: "digantasen/inlp-assignment3-models"
+    hf_filename: task2_ssm.pt
+  bilstm:
+    enabled: false
+    type: bilstm
+    checkpoint_path: outputs/checkpoints/task2_bilstm.pt
+    hf_repo_id: "digantasen/inlp-assignment3-models"
+    hf_filename: task2_bilstm.pt
+
+correction:
+  top_k: 4
+  low_conf_threshold: 0.05
+  edit_penalty: 1.5
+  only_correct_unk: true
+  min_gain: 0.6
+  max_edit_ratio: 0.45
+  progress_every: 100
+
+runtime:
+  output_dir: outputs
+  checkpoints_dir: outputs/checkpoints
+  results_dir: outputs/results
+  metrics_name: task3_ssm_metrics.json
+  use_wandb: true
+  wandb_project: inlp-assignment3-task3
+  wandb_name: null

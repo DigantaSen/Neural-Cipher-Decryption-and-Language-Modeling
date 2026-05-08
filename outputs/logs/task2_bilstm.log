@@ -1,0 +1,22 @@
+2026-03-29 15:22:45,987 | INFO | starting task2 run mode=evaluate config=config\task2\bilstm.yaml
+2026-03-29 15:22:52,612 | INFO | evaluation perplexity: 159.01
+2026-03-29 15:22:56,064 | INFO | finished task2 run
+2026-03-30 19:08:18,407 | INFO | starting task2 run mode=evaluate config=config\task2\bilstm.yaml
+2026-03-30 19:08:25,191 | INFO | evaluation perplexity: 159.01
+2026-03-30 19:08:27,627 | INFO | finished task2 run
+2026-04-17 21:41:02,590 | INFO | starting task2 run mode=both config=config\task2\bilstm.yaml
+2026-04-17 21:41:49,675 | INFO | [BILSTM] epoch=1 train_loss=6.0407 val_ppl=218.56
+2026-04-17 21:42:28,549 | INFO | [BILSTM] epoch=2 train_loss=5.5836 val_ppl=180.28
+2026-04-17 21:43:07,698 | INFO | [BILSTM] epoch=3 train_loss=5.2258 val_ppl=163.51
+2026-04-17 21:43:46,957 | INFO | [BILSTM] epoch=4 train_loss=4.9018 val_ppl=159.01
+2026-04-17 21:44:27,372 | INFO | [BILSTM] epoch=5 train_loss=4.5953 val_ppl=166.13
+2026-04-17 21:45:08,231 | INFO | [BILSTM] epoch=6 train_loss=4.2959 val_ppl=169.83
+2026-04-17 21:45:49,581 | INFO | [BILSTM] epoch=7 train_loss=4.0064 val_ppl=178.74
+2026-04-17 21:46:31,128 | INFO | [BILSTM] epoch=8 train_loss=3.7484 val_ppl=192.99
+2026-04-17 21:47:13,028 | INFO | [BILSTM] epoch=9 train_loss=3.5012 val_ppl=203.84
+2026-04-17 21:47:55,167 | INFO | [BILSTM] epoch=10 train_loss=3.1995 val_ppl=208.29
+2026-04-17 21:48:38,036 | INFO | [BILSTM] epoch=11 train_loss=3.0622 val_ppl=216.03
+2026-04-17 21:48:38,038 | INFO | [BILSTM] early stop at epoch 11 best_val_ppl=159.01
+2026-04-17 21:48:38,277 | INFO | saved checkpoint: outputs\checkpoints\task2_bilstm.pt
+2026-04-17 21:48:46,212 | INFO | evaluation perplexity: 159.01
+2026-04-17 21:49:27,963 | INFO | finished task2 run

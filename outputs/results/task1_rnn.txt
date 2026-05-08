@@ -1,0 +1,3 @@
+char_accuracy: 0.662051
+word_accuracy: 0.483369
+avg_levenshtein: 44.684400

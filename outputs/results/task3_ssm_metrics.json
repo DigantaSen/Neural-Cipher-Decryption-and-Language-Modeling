@@ -1,0 +1,86 @@
+{
+  "setup": {
+    "decryption_model": "lstm",
+    "noise_files": [
+      "data/cipher_01.txt",
+      "data/cipher_02.txt",
+      "data/cipher_03.txt",
+      "data/cipher_04.txt"
+    ],
+    "mode": "evaluate"
+  },
+  "noise_levels": {
+    "cipher_01.txt": {
+      "decryption_only": {
+        "char_accuracy": 0.6684714064174119,
+        "word_accuracy": 0.40204530867296595,
+        "avg_levenshtein": 40.62166666666667,
+        "bleu": 0.11585915602912404,
+        "rouge_l": 0.4239116821308188,
+        "ssm_ppl": 22.285469013672827
+      },
+      "decryption_plus_ssm": {
+        "char_accuracy": 0.15191992285236974,
+        "word_accuracy": 0.2868653759065621,
+        "avg_levenshtein": 74.5825,
+        "bleu": 0.10301108821810238,
+        "rouge_l": 0.39337895027991543,
+        "ssm_ppl": 22.07212652130538
+      }
+    },
+    "cipher_02.txt": {
+      "decryption_only": {
+        "char_accuracy": 0.5772876060396913,
+        "word_accuracy": 0.2927303653217448,
+        "avg_levenshtein": 49.62583333333333,
+        "bleu": 0.043709855663839434,
+        "rouge_l": 0.3203634599471345,
+        "ssm_ppl": 16.941509658491483
+      },
+      "decryption_plus_ssm": {
+        "char_accuracy": 0.12053029971706915,
+        "word_accuracy": 0.1975446753882649,
+        "avg_levenshtein": 82.77166666666666,
+        "bleu": 0.0446159140503477,
+        "rouge_l": 0.30155306115417196,
+        "ssm_ppl": 16.816946976859068
+      }
+    },
+    "cipher_03.txt": {
+      "decryption_only": {
+        "char_accuracy": 0.5068802301204937,
+        "word_accuracy": 0.22550739200646955,
+        "avg_levenshtein": 56.79333333333334,
+        "bleu": 0.019326991727406637,
+        "rouge_l": 0.25521743101247246,
+        "ssm_ppl": 14.48368825475094
+      },
+      "decryption_plus_ssm": {
+        "char_accuracy": 0.11014497500356825,
+        "word_accuracy": 0.13817376175463275,
+        "avg_levenshtein": 87.5975,
+        "bleu": 0.02090864605915893,
+        "rouge_l": 0.24201984200847965,
+        "ssm_ppl": 14.450660957118933
+      }
+    },
+    "cipher_04.txt": {
+      "decryption_only": {
+        "char_accuracy": 0.46456984541646923,
+        "word_accuracy": 0.1916060509363076,
+        "avg_levenshtein": 60.86416666666667,
+        "bleu": 0.010984845234205341,
+        "rouge_l": 0.22128734934746105,
+        "ssm_ppl": 13.112476763654318
+      },
+      "decryption_plus_ssm": {
+        "char_accuracy": 0.09980161357875662,
+        "word_accuracy": 0.10764541284594216,
+        "avg_levenshtein": 89.96416666666667,
+        "bleu": 0.012191167127258495,
+        "rouge_l": 0.2073303052591862,
+        "ssm_ppl": 13.079463613231914
+      }
+    }
+  }
+}

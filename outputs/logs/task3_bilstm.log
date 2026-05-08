@@ -1,0 +1,110 @@
+2026-03-29 15:23:08,952 | INFO | starting task3 run mode=evaluate config=config\task3\bilstm.yaml
+2026-03-29 15:24:06,157 | INFO | [cipher_01.txt] bilstm correction 100/1200
+2026-03-29 15:24:24,748 | INFO | [cipher_01.txt] bilstm correction 200/1200
+2026-03-29 15:24:40,585 | INFO | [cipher_01.txt] bilstm correction 300/1200
+2026-03-29 15:25:04,564 | INFO | [cipher_01.txt] bilstm correction 400/1200
+2026-03-29 15:25:26,796 | INFO | [cipher_01.txt] bilstm correction 500/1200
+2026-03-29 15:25:45,213 | INFO | [cipher_01.txt] bilstm correction 600/1200
+2026-03-29 15:25:57,706 | INFO | [cipher_01.txt] bilstm correction 700/1200
+2026-03-29 15:26:15,430 | INFO | [cipher_01.txt] bilstm correction 800/1200
+2026-03-29 15:26:28,615 | INFO | [cipher_01.txt] bilstm correction 900/1200
+2026-03-29 15:26:45,777 | INFO | [cipher_01.txt] bilstm correction 1000/1200
+2026-03-29 15:27:05,086 | INFO | [cipher_01.txt] bilstm correction 1100/1200
+2026-03-29 15:27:20,813 | INFO | [cipher_01.txt] bilstm correction 1200/1200
+2026-03-29 15:39:25,079 | INFO | [cipher_01.txt] done
+2026-03-29 15:40:18,076 | INFO | [cipher_02.txt] bilstm correction 100/1200
+2026-03-29 15:40:37,678 | INFO | [cipher_02.txt] bilstm correction 200/1200
+2026-03-29 15:40:54,877 | INFO | [cipher_02.txt] bilstm correction 300/1200
+2026-03-29 15:41:20,675 | INFO | [cipher_02.txt] bilstm correction 400/1200
+2026-03-29 15:41:44,111 | INFO | [cipher_02.txt] bilstm correction 500/1200
+2026-03-29 15:42:04,193 | INFO | [cipher_02.txt] bilstm correction 600/1200
+2026-03-29 15:42:17,466 | INFO | [cipher_02.txt] bilstm correction 700/1200
+2026-03-29 15:42:36,436 | INFO | [cipher_02.txt] bilstm correction 800/1200
+2026-03-29 15:42:50,105 | INFO | [cipher_02.txt] bilstm correction 900/1200
+2026-03-29 15:43:08,698 | INFO | [cipher_02.txt] bilstm correction 1000/1200
+2026-03-29 15:43:29,908 | INFO | [cipher_02.txt] bilstm correction 1100/1200
+2026-03-29 15:43:46,816 | INFO | [cipher_02.txt] bilstm correction 1200/1200
+2026-03-29 15:55:43,535 | INFO | [cipher_02.txt] done
+2026-03-29 15:56:36,926 | INFO | [cipher_03.txt] bilstm correction 100/1200
+2026-03-29 15:56:57,203 | INFO | [cipher_03.txt] bilstm correction 200/1200
+2026-03-29 15:57:15,135 | INFO | [cipher_03.txt] bilstm correction 300/1200
+2026-03-29 15:57:41,521 | INFO | [cipher_03.txt] bilstm correction 400/1200
+2026-03-29 15:58:05,953 | INFO | [cipher_03.txt] bilstm correction 500/1200
+2026-03-29 15:58:26,019 | INFO | [cipher_03.txt] bilstm correction 600/1200
+2026-03-29 15:58:39,705 | INFO | [cipher_03.txt] bilstm correction 700/1200
+2026-03-29 15:58:59,297 | INFO | [cipher_03.txt] bilstm correction 800/1200
+2026-03-29 15:59:13,818 | INFO | [cipher_03.txt] bilstm correction 900/1200
+2026-03-29 15:59:32,008 | INFO | [cipher_03.txt] bilstm correction 1000/1200
+2026-03-29 15:59:53,707 | INFO | [cipher_03.txt] bilstm correction 1100/1200
+2026-03-29 16:00:10,956 | INFO | [cipher_03.txt] bilstm correction 1200/1200
+2026-03-29 16:11:55,318 | INFO | [cipher_03.txt] done
+2026-03-29 16:12:49,523 | INFO | [cipher_04.txt] bilstm correction 100/1200
+2026-03-29 16:13:10,384 | INFO | [cipher_04.txt] bilstm correction 200/1200
+2026-03-29 16:13:28,548 | INFO | [cipher_04.txt] bilstm correction 300/1200
+2026-03-29 16:13:55,449 | INFO | [cipher_04.txt] bilstm correction 400/1200
+2026-03-29 16:14:20,529 | INFO | [cipher_04.txt] bilstm correction 500/1200
+2026-03-29 16:14:41,430 | INFO | [cipher_04.txt] bilstm correction 600/1200
+2026-03-29 16:14:55,764 | INFO | [cipher_04.txt] bilstm correction 700/1200
+2026-03-29 16:15:15,482 | INFO | [cipher_04.txt] bilstm correction 800/1200
+2026-03-29 16:15:30,561 | INFO | [cipher_04.txt] bilstm correction 900/1200
+2026-03-29 16:15:49,996 | INFO | [cipher_04.txt] bilstm correction 1000/1200
+2026-03-29 16:16:11,398 | INFO | [cipher_04.txt] bilstm correction 1100/1200
+2026-03-29 16:16:29,516 | INFO | [cipher_04.txt] bilstm correction 1200/1200
+2026-03-29 16:28:12,190 | INFO | [cipher_04.txt] done
+2026-03-29 16:28:13,647 | INFO | task3 metrics saved: outputs\results\task3_bilstm_metrics.json
+2026-03-29 16:28:15,812 | INFO | finished task3 run
+2026-03-30 17:57:04,862 | INFO | starting task3 run mode=evaluate config=config\task3\bilstm.yaml
+2026-03-30 17:58:00,502 | INFO | [cipher_01.txt] bilstm correction 100/1200
+2026-03-30 17:58:17,735 | INFO | [cipher_01.txt] bilstm correction 200/1200
+2026-03-30 17:58:32,490 | INFO | [cipher_01.txt] bilstm correction 300/1200
+2026-03-30 17:58:57,283 | INFO | [cipher_01.txt] bilstm correction 400/1200
+2026-03-30 17:59:18,259 | INFO | [cipher_01.txt] bilstm correction 500/1200
+2026-03-30 17:59:35,794 | INFO | [cipher_01.txt] bilstm correction 600/1200
+2026-03-30 17:59:46,933 | INFO | [cipher_01.txt] bilstm correction 700/1200
+2026-03-30 18:00:02,685 | INFO | [cipher_01.txt] bilstm correction 800/1200
+2026-03-30 18:00:15,300 | INFO | [cipher_01.txt] bilstm correction 900/1200
+2026-03-30 18:00:30,855 | INFO | [cipher_01.txt] bilstm correction 1000/1200
+2026-03-30 18:00:49,326 | INFO | [cipher_01.txt] bilstm correction 1100/1200
+2026-03-30 18:01:03,443 | INFO | [cipher_01.txt] bilstm correction 1200/1200
+2026-03-30 18:13:19,989 | INFO | [cipher_01.txt] done
+2026-03-30 18:14:13,477 | INFO | [cipher_02.txt] bilstm correction 100/1200
+2026-03-30 18:14:32,636 | INFO | [cipher_02.txt] bilstm correction 200/1200
+2026-03-30 18:14:49,596 | INFO | [cipher_02.txt] bilstm correction 300/1200
+2026-03-30 18:15:16,164 | INFO | [cipher_02.txt] bilstm correction 400/1200
+2026-03-30 18:15:39,078 | INFO | [cipher_02.txt] bilstm correction 500/1200
+2026-03-30 18:15:58,462 | INFO | [cipher_02.txt] bilstm correction 600/1200
+2026-03-30 18:16:11,373 | INFO | [cipher_02.txt] bilstm correction 700/1200
+2026-03-30 18:16:30,449 | INFO | [cipher_02.txt] bilstm correction 800/1200
+2026-03-30 18:16:44,445 | INFO | [cipher_02.txt] bilstm correction 900/1200
+2026-03-30 18:17:02,802 | INFO | [cipher_02.txt] bilstm correction 1000/1200
+2026-03-30 18:17:23,478 | INFO | [cipher_02.txt] bilstm correction 1100/1200
+2026-03-30 18:17:40,134 | INFO | [cipher_02.txt] bilstm correction 1200/1200
+2026-03-30 18:29:49,662 | INFO | [cipher_02.txt] done
+2026-03-30 18:30:43,024 | INFO | [cipher_03.txt] bilstm correction 100/1200
+2026-03-30 18:31:03,363 | INFO | [cipher_03.txt] bilstm correction 200/1200
+2026-03-30 18:31:20,598 | INFO | [cipher_03.txt] bilstm correction 300/1200
+2026-03-30 18:31:48,510 | INFO | [cipher_03.txt] bilstm correction 400/1200
+2026-03-30 18:32:13,700 | INFO | [cipher_03.txt] bilstm correction 500/1200
+2026-03-30 18:32:34,497 | INFO | [cipher_03.txt] bilstm correction 600/1200
+2026-03-30 18:32:48,136 | INFO | [cipher_03.txt] bilstm correction 700/1200
+2026-03-30 18:33:07,719 | INFO | [cipher_03.txt] bilstm correction 800/1200
+2026-03-30 18:33:22,180 | INFO | [cipher_03.txt] bilstm correction 900/1200
+2026-03-30 18:33:40,744 | INFO | [cipher_03.txt] bilstm correction 1000/1200
+2026-03-30 18:34:02,359 | INFO | [cipher_03.txt] bilstm correction 1100/1200
+2026-03-30 18:34:20,327 | INFO | [cipher_03.txt] bilstm correction 1200/1200
+2026-03-30 18:46:19,509 | INFO | [cipher_03.txt] done
+2026-03-30 18:47:13,435 | INFO | [cipher_04.txt] bilstm correction 100/1200
+2026-03-30 18:47:34,748 | INFO | [cipher_04.txt] bilstm correction 200/1200
+2026-03-30 18:47:52,817 | INFO | [cipher_04.txt] bilstm correction 300/1200
+2026-03-30 18:48:20,205 | INFO | [cipher_04.txt] bilstm correction 400/1200
+2026-03-30 18:48:45,496 | INFO | [cipher_04.txt] bilstm correction 500/1200
+2026-03-30 18:49:06,733 | INFO | [cipher_04.txt] bilstm correction 600/1200
+2026-03-30 18:49:21,092 | INFO | [cipher_04.txt] bilstm correction 700/1200
+2026-03-30 18:49:41,734 | INFO | [cipher_04.txt] bilstm correction 800/1200
+2026-03-30 18:49:56,476 | INFO | [cipher_04.txt] bilstm correction 900/1200
+2026-03-30 18:50:16,312 | INFO | [cipher_04.txt] bilstm correction 1000/1200
+2026-03-30 18:50:38,075 | INFO | [cipher_04.txt] bilstm correction 1100/1200
+2026-03-30 18:50:56,441 | INFO | [cipher_04.txt] bilstm correction 1200/1200
+2026-03-30 19:02:49,897 | INFO | [cipher_04.txt] done
+2026-03-30 19:02:52,157 | INFO | task3 metrics saved: outputs\results\task3_bilstm_metrics.json
+2026-03-30 19:02:55,070 | INFO | finished task3 run

@@ -1,0 +1,38 @@
+data:
+  plain_path: data/plain.txt
+  max_words: 100000
+  train_split: 0.9
+  min_freq: 5
+  seed: 42
+
+model:
+  embed_dim: 256
+  d_state: 128
+  num_layers: 2
+  dropout: 0.3
+
+train:
+  seq_len: 32
+  nwp_stride: 4
+  batch_size: 128
+  num_workers: 0
+  epochs: 20
+  lr: 0.0003
+  weight_decay: 0.00001
+  grad_clip: 0.5
+  label_smoothing: 0.1
+  log_every: 100
+  early_stop_patience: 5
+  lr_patience: 3
+  min_lr: 0.000001
+
+runtime:
+  output_dir: outputs
+  checkpoints_dir: outputs/checkpoints
+  results_dir: outputs/results
+  checkpoint_name: task2_ssm.pt
+  metrics_name: task2_ssm_metrics.json
+  use_wandb: true
+  wandb_project: inlp-assignment3-task2
+  wandb_name: null
+  hf_repo_id: "digantasen/inlp-assignment3-models"

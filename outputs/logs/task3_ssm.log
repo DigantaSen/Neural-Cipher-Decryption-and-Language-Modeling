@@ -1,0 +1,165 @@
+2026-03-29 15:12:38,503 | INFO | starting task3 run mode=evaluate config=config\task3\ssm.yaml
+2026-03-29 15:13:19,433 | INFO | [cipher_01.txt] ssm correction 100/1200
+2026-03-29 15:13:22,028 | INFO | [cipher_01.txt] ssm correction 200/1200
+2026-03-29 15:13:24,494 | INFO | [cipher_01.txt] ssm correction 300/1200
+2026-03-29 15:13:27,322 | INFO | [cipher_01.txt] ssm correction 400/1200
+2026-03-29 15:13:30,049 | INFO | [cipher_01.txt] ssm correction 500/1200
+2026-03-29 15:13:32,296 | INFO | [cipher_01.txt] ssm correction 600/1200
+2026-03-29 15:13:34,191 | INFO | [cipher_01.txt] ssm correction 700/1200
+2026-03-29 15:13:36,366 | INFO | [cipher_01.txt] ssm correction 800/1200
+2026-03-29 15:13:38,268 | INFO | [cipher_01.txt] ssm correction 900/1200
+2026-03-29 15:13:40,440 | INFO | [cipher_01.txt] ssm correction 1000/1200
+2026-03-29 15:13:42,935 | INFO | [cipher_01.txt] ssm correction 1100/1200
+2026-03-29 15:13:44,965 | INFO | [cipher_01.txt] ssm correction 1200/1200
+2026-03-29 15:13:53,075 | INFO | [cipher_01.txt] done
+2026-03-29 15:14:28,620 | INFO | [cipher_02.txt] ssm correction 100/1200
+2026-03-29 15:14:31,256 | INFO | [cipher_02.txt] ssm correction 200/1200
+2026-03-29 15:14:33,760 | INFO | [cipher_02.txt] ssm correction 300/1200
+2026-03-29 15:14:36,868 | INFO | [cipher_02.txt] ssm correction 400/1200
+2026-03-29 15:14:39,588 | INFO | [cipher_02.txt] ssm correction 500/1200
+2026-03-29 15:14:42,200 | INFO | [cipher_02.txt] ssm correction 600/1200
+2026-03-29 15:14:44,582 | INFO | [cipher_02.txt] ssm correction 700/1200
+2026-03-29 15:14:47,001 | INFO | [cipher_02.txt] ssm correction 800/1200
+2026-03-29 15:14:49,093 | INFO | [cipher_02.txt] ssm correction 900/1200
+2026-03-29 15:14:51,446 | INFO | [cipher_02.txt] ssm correction 1000/1200
+2026-03-29 15:14:54,144 | INFO | [cipher_02.txt] ssm correction 1100/1200
+2026-03-29 15:14:56,404 | INFO | [cipher_02.txt] ssm correction 1200/1200
+2026-03-29 15:15:04,083 | INFO | [cipher_02.txt] done
+2026-03-29 15:15:39,744 | INFO | [cipher_03.txt] ssm correction 100/1200
+2026-03-29 15:15:42,434 | INFO | [cipher_03.txt] ssm correction 200/1200
+2026-03-29 15:15:45,232 | INFO | [cipher_03.txt] ssm correction 300/1200
+2026-03-29 15:15:48,315 | INFO | [cipher_03.txt] ssm correction 400/1200
+2026-03-29 15:15:51,346 | INFO | [cipher_03.txt] ssm correction 500/1200
+2026-03-29 15:15:53,932 | INFO | [cipher_03.txt] ssm correction 600/1200
+2026-03-29 15:15:55,979 | INFO | [cipher_03.txt] ssm correction 700/1200
+2026-03-29 15:15:58,479 | INFO | [cipher_03.txt] ssm correction 800/1200
+2026-03-29 15:16:00,639 | INFO | [cipher_03.txt] ssm correction 900/1200
+2026-03-29 15:16:03,061 | INFO | [cipher_03.txt] ssm correction 1000/1200
+2026-03-29 15:16:05,693 | INFO | [cipher_03.txt] ssm correction 1100/1200
+2026-03-29 15:16:08,106 | INFO | [cipher_03.txt] ssm correction 1200/1200
+2026-03-29 15:16:16,489 | INFO | [cipher_03.txt] done
+2026-03-29 15:16:52,711 | INFO | [cipher_04.txt] ssm correction 100/1200
+2026-03-29 15:16:55,548 | INFO | [cipher_04.txt] ssm correction 200/1200
+2026-03-29 15:16:58,030 | INFO | [cipher_04.txt] ssm correction 300/1200
+2026-03-29 15:17:01,254 | INFO | [cipher_04.txt] ssm correction 400/1200
+2026-03-29 15:17:04,381 | INFO | [cipher_04.txt] ssm correction 500/1200
+2026-03-29 15:17:06,920 | INFO | [cipher_04.txt] ssm correction 600/1200
+2026-03-29 15:17:08,982 | INFO | [cipher_04.txt] ssm correction 700/1200
+2026-03-29 15:17:11,601 | INFO | [cipher_04.txt] ssm correction 800/1200
+2026-03-29 15:17:13,898 | INFO | [cipher_04.txt] ssm correction 900/1200
+2026-03-29 15:17:16,664 | INFO | [cipher_04.txt] ssm correction 1000/1200
+2026-03-29 15:17:19,454 | INFO | [cipher_04.txt] ssm correction 1100/1200
+2026-03-29 15:17:22,020 | INFO | [cipher_04.txt] ssm correction 1200/1200
+2026-03-29 15:17:30,329 | INFO | [cipher_04.txt] done
+2026-03-29 15:17:31,590 | INFO | task3 metrics saved: outputs\results\task3_ssm_metrics.json
+2026-03-29 15:17:33,569 | INFO | finished task3 run
+2026-03-30 17:47:39,138 | INFO | starting task3 run mode=evaluate config=config\task3\ssm.yaml
+2026-03-30 17:48:18,947 | INFO | [cipher_01.txt] ssm correction 100/1200
+2026-03-30 17:48:20,908 | INFO | [cipher_01.txt] ssm correction 200/1200
+2026-03-30 17:48:22,570 | INFO | [cipher_01.txt] ssm correction 300/1200
+2026-03-30 17:48:24,984 | INFO | [cipher_01.txt] ssm correction 400/1200
+2026-03-30 17:48:27,338 | INFO | [cipher_01.txt] ssm correction 500/1200
+2026-03-30 17:48:29,808 | INFO | [cipher_01.txt] ssm correction 600/1200
+2026-03-30 17:48:31,292 | INFO | [cipher_01.txt] ssm correction 700/1200
+2026-03-30 17:48:33,203 | INFO | [cipher_01.txt] ssm correction 800/1200
+2026-03-30 17:48:35,105 | INFO | [cipher_01.txt] ssm correction 900/1200
+2026-03-30 17:48:37,019 | INFO | [cipher_01.txt] ssm correction 1000/1200
+2026-03-30 17:48:39,184 | INFO | [cipher_01.txt] ssm correction 1100/1200
+2026-03-30 17:48:41,093 | INFO | [cipher_01.txt] ssm correction 1200/1200
+2026-03-30 17:48:49,913 | INFO | [cipher_01.txt] done
+2026-03-30 17:49:25,952 | INFO | [cipher_02.txt] ssm correction 100/1200
+2026-03-30 17:49:28,214 | INFO | [cipher_02.txt] ssm correction 200/1200
+2026-03-30 17:49:30,252 | INFO | [cipher_02.txt] ssm correction 300/1200
+2026-03-30 17:49:33,019 | INFO | [cipher_02.txt] ssm correction 400/1200
+2026-03-30 17:49:35,715 | INFO | [cipher_02.txt] ssm correction 500/1200
+2026-03-30 17:49:38,163 | INFO | [cipher_02.txt] ssm correction 600/1200
+2026-03-30 17:49:40,177 | INFO | [cipher_02.txt] ssm correction 700/1200
+2026-03-30 17:49:42,456 | INFO | [cipher_02.txt] ssm correction 800/1200
+2026-03-30 17:49:44,589 | INFO | [cipher_02.txt] ssm correction 900/1200
+2026-03-30 17:49:46,890 | INFO | [cipher_02.txt] ssm correction 1000/1200
+2026-03-30 17:49:49,446 | INFO | [cipher_02.txt] ssm correction 1100/1200
+2026-03-30 17:49:51,739 | INFO | [cipher_02.txt] ssm correction 1200/1200
+2026-03-30 17:50:00,536 | INFO | [cipher_02.txt] done
+2026-03-30 17:50:36,163 | INFO | [cipher_03.txt] ssm correction 100/1200
+2026-03-30 17:50:38,803 | INFO | [cipher_03.txt] ssm correction 200/1200
+2026-03-30 17:50:41,130 | INFO | [cipher_03.txt] ssm correction 300/1200
+2026-03-30 17:50:44,701 | INFO | [cipher_03.txt] ssm correction 400/1200
+2026-03-30 17:50:48,404 | INFO | [cipher_03.txt] ssm correction 500/1200
+2026-03-30 17:50:51,053 | INFO | [cipher_03.txt] ssm correction 600/1200
+2026-03-30 17:50:52,875 | INFO | [cipher_03.txt] ssm correction 700/1200
+2026-03-30 17:50:55,275 | INFO | [cipher_03.txt] ssm correction 800/1200
+2026-03-30 17:50:57,236 | INFO | [cipher_03.txt] ssm correction 900/1200
+2026-03-30 17:50:59,626 | INFO | [cipher_03.txt] ssm correction 1000/1200
+2026-03-30 17:51:02,091 | INFO | [cipher_03.txt] ssm correction 1100/1200
+2026-03-30 17:51:04,307 | INFO | [cipher_03.txt] ssm correction 1200/1200
+2026-03-30 17:51:12,183 | INFO | [cipher_03.txt] done
+2026-03-30 17:51:47,760 | INFO | [cipher_04.txt] ssm correction 100/1200
+2026-03-30 17:51:50,422 | INFO | [cipher_04.txt] ssm correction 200/1200
+2026-03-30 17:51:52,582 | INFO | [cipher_04.txt] ssm correction 300/1200
+2026-03-30 17:51:55,500 | INFO | [cipher_04.txt] ssm correction 400/1200
+2026-03-30 17:51:58,515 | INFO | [cipher_04.txt] ssm correction 500/1200
+2026-03-30 17:52:01,154 | INFO | [cipher_04.txt] ssm correction 600/1200
+2026-03-30 17:52:03,280 | INFO | [cipher_04.txt] ssm correction 700/1200
+2026-03-30 17:52:06,037 | INFO | [cipher_04.txt] ssm correction 800/1200
+2026-03-30 17:52:08,246 | INFO | [cipher_04.txt] ssm correction 900/1200
+2026-03-30 17:52:10,865 | INFO | [cipher_04.txt] ssm correction 1000/1200
+2026-03-30 17:52:13,426 | INFO | [cipher_04.txt] ssm correction 1100/1200
+2026-03-30 17:52:15,869 | INFO | [cipher_04.txt] ssm correction 1200/1200
+2026-03-30 17:52:24,064 | INFO | [cipher_04.txt] done
+2026-03-30 17:52:25,363 | INFO | task3 metrics saved: outputs\results\task3_ssm_metrics.json
+2026-03-30 17:52:27,138 | INFO | finished task3 run
+2026-03-30 21:49:41,042 | INFO | starting task3 run mode=evaluate config=config\task3\ssm.yaml
+2026-03-30 21:50:26,421 | INFO | [cipher_01.txt] ssm correction 100/1200
+2026-03-30 21:50:28,643 | INFO | [cipher_01.txt] ssm correction 200/1200
+2026-03-30 21:50:30,508 | INFO | [cipher_01.txt] ssm correction 300/1200
+2026-03-30 21:50:33,193 | INFO | [cipher_01.txt] ssm correction 400/1200
+2026-03-30 21:50:35,472 | INFO | [cipher_01.txt] ssm correction 500/1200
+2026-03-30 21:50:37,411 | INFO | [cipher_01.txt] ssm correction 600/1200
+2026-03-30 21:50:39,025 | INFO | [cipher_01.txt] ssm correction 700/1200
+2026-03-30 21:50:40,951 | INFO | [cipher_01.txt] ssm correction 800/1200
+2026-03-30 21:50:42,516 | INFO | [cipher_01.txt] ssm correction 900/1200
+2026-03-30 21:50:44,353 | INFO | [cipher_01.txt] ssm correction 1000/1200
+2026-03-30 21:50:46,667 | INFO | [cipher_01.txt] ssm correction 1100/1200
+2026-03-30 21:50:48,335 | INFO | [cipher_01.txt] ssm correction 1200/1200
+2026-03-30 21:50:55,953 | INFO | [cipher_01.txt] done
+2026-03-30 21:51:31,103 | INFO | [cipher_02.txt] ssm correction 100/1200
+2026-03-30 21:51:33,530 | INFO | [cipher_02.txt] ssm correction 200/1200
+2026-03-30 21:51:35,635 | INFO | [cipher_02.txt] ssm correction 300/1200
+2026-03-30 21:51:38,599 | INFO | [cipher_02.txt] ssm correction 400/1200
+2026-03-30 21:51:41,219 | INFO | [cipher_02.txt] ssm correction 500/1200
+2026-03-30 21:51:43,757 | INFO | [cipher_02.txt] ssm correction 600/1200
+2026-03-30 21:51:45,888 | INFO | [cipher_02.txt] ssm correction 700/1200
+2026-03-30 21:51:48,333 | INFO | [cipher_02.txt] ssm correction 800/1200
+2026-03-30 21:51:50,353 | INFO | [cipher_02.txt] ssm correction 900/1200
+2026-03-30 21:51:52,634 | INFO | [cipher_02.txt] ssm correction 1000/1200
+2026-03-30 21:51:55,381 | INFO | [cipher_02.txt] ssm correction 1100/1200
+2026-03-30 21:51:57,481 | INFO | [cipher_02.txt] ssm correction 1200/1200
+2026-03-30 21:52:05,335 | INFO | [cipher_02.txt] done
+2026-03-30 21:52:40,150 | INFO | [cipher_03.txt] ssm correction 100/1200
+2026-03-30 21:52:42,556 | INFO | [cipher_03.txt] ssm correction 200/1200
+2026-03-30 21:52:44,711 | INFO | [cipher_03.txt] ssm correction 300/1200
+2026-03-30 21:52:48,121 | INFO | [cipher_03.txt] ssm correction 400/1200
+2026-03-30 21:52:50,887 | INFO | [cipher_03.txt] ssm correction 500/1200
+2026-03-30 21:52:53,425 | INFO | [cipher_03.txt] ssm correction 600/1200
+2026-03-30 21:52:55,556 | INFO | [cipher_03.txt] ssm correction 700/1200
+2026-03-30 21:52:58,257 | INFO | [cipher_03.txt] ssm correction 800/1200
+2026-03-30 21:53:00,533 | INFO | [cipher_03.txt] ssm correction 900/1200
+2026-03-30 21:53:03,315 | INFO | [cipher_03.txt] ssm correction 1000/1200
+2026-03-30 21:53:05,958 | INFO | [cipher_03.txt] ssm correction 1100/1200
+2026-03-30 21:53:08,257 | INFO | [cipher_03.txt] ssm correction 1200/1200
+2026-03-30 21:53:15,953 | INFO | [cipher_03.txt] done
+2026-03-30 21:53:50,891 | INFO | [cipher_04.txt] ssm correction 100/1200
+2026-03-30 21:53:53,368 | INFO | [cipher_04.txt] ssm correction 200/1200
+2026-03-30 21:53:55,517 | INFO | [cipher_04.txt] ssm correction 300/1200
+2026-03-30 21:53:58,469 | INFO | [cipher_04.txt] ssm correction 400/1200
+2026-03-30 21:54:01,304 | INFO | [cipher_04.txt] ssm correction 500/1200
+2026-03-30 21:54:03,813 | INFO | [cipher_04.txt] ssm correction 600/1200
+2026-03-30 21:54:06,345 | INFO | [cipher_04.txt] ssm correction 700/1200
+2026-03-30 21:54:09,215 | INFO | [cipher_04.txt] ssm correction 800/1200
+2026-03-30 21:54:11,542 | INFO | [cipher_04.txt] ssm correction 900/1200
+2026-03-30 21:54:14,335 | INFO | [cipher_04.txt] ssm correction 1000/1200
+2026-03-30 21:54:16,801 | INFO | [cipher_04.txt] ssm correction 1100/1200
+2026-03-30 21:54:19,605 | INFO | [cipher_04.txt] ssm correction 1200/1200
+2026-03-30 21:54:27,159 | INFO | [cipher_04.txt] done
+2026-03-30 21:54:28,306 | INFO | task3 metrics saved: outputs\results\task3_ssm_metrics.json
+2026-03-30 21:54:30,713 | INFO | finished task3 run

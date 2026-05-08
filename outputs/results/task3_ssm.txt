@@ -1,0 +1,65 @@
+decryption_model: lstm
+
+[cipher_01.txt]
+decryption_only:
+  char_accuracy: 0.668471
+  word_accuracy: 0.402045
+  avg_levenshtein: 40.621667
+  bleu: 0.115859
+  rouge_l: 0.423912
+  ssm_ppl: 22.285469
+decryption_plus_ssm:
+  char_accuracy: 0.151920
+  word_accuracy: 0.286865
+  avg_levenshtein: 74.582500
+  bleu: 0.103011
+  rouge_l: 0.393379
+  ssm_ppl: 22.072127
+
+[cipher_02.txt]
+decryption_only:
+  char_accuracy: 0.577288
+  word_accuracy: 0.292730
+  avg_levenshtein: 49.625833
+  bleu: 0.043710
+  rouge_l: 0.320363
+  ssm_ppl: 16.941510
+decryption_plus_ssm:
+  char_accuracy: 0.120530
+  word_accuracy: 0.197545
+  avg_levenshtein: 82.771667
+  bleu: 0.044616
+  rouge_l: 0.301553
+  ssm_ppl: 16.816947
+
+[cipher_03.txt]
+decryption_only:
+  char_accuracy: 0.506880
+  word_accuracy: 0.225507
+  avg_levenshtein: 56.793333
+  bleu: 0.019327
+  rouge_l: 0.255217
+  ssm_ppl: 14.483688
+decryption_plus_ssm:
+  char_accuracy: 0.110145
+  word_accuracy: 0.138174
+  avg_levenshtein: 87.597500
+  bleu: 0.020909
+  rouge_l: 0.242020
+  ssm_ppl: 14.450661
+
+[cipher_04.txt]
+decryption_only:
+  char_accuracy: 0.464570
+  word_accuracy: 0.191606
+  avg_levenshtein: 60.864167
+  bleu: 0.010985
+  rouge_l: 0.221287
+  ssm_ppl: 13.112477
+decryption_plus_ssm:
+  char_accuracy: 0.099802
+  word_accuracy: 0.107645
+  avg_levenshtein: 89.964167
+  bleu: 0.012191
+  rouge_l: 0.207330
+  ssm_ppl: 13.079464

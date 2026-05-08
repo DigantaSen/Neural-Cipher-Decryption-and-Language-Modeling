@@ -1,0 +1,29 @@
+2026-03-29 15:12:16,056 | INFO | starting task2 run mode=evaluate config=config\task2\ssm.yaml
+2026-03-29 15:12:21,109 | INFO | evaluation perplexity: 152.23
+2026-03-29 15:12:23,624 | INFO | finished task2 run
+2026-03-30 19:08:01,403 | INFO | starting task2 run mode=evaluate config=config\task2\ssm.yaml
+2026-03-30 19:08:07,819 | INFO | evaluation perplexity: 152.23
+2026-03-30 19:08:10,958 | INFO | finished task2 run
+2026-04-17 19:52:51,063 | INFO | starting task2 run mode=both config=config\task2\ssm.yaml
+2026-04-17 19:53:02,848 | INFO | [SSM] epoch=1 step=100/176 loss=6.2309
+2026-04-17 19:53:05,333 | INFO | [SSM] epoch=1 train_loss=6.0152 val_ppl=187.17
+2026-04-17 19:53:08,358 | INFO | [SSM] epoch=2 step=100/176 loss=5.4822
+2026-04-17 19:53:10,829 | INFO | [SSM] epoch=2 train_loss=5.4306 val_ppl=159.47
+2026-04-17 19:53:13,856 | INFO | [SSM] epoch=3 step=100/176 loss=5.2483
+2026-04-17 19:53:16,337 | INFO | [SSM] epoch=3 train_loss=5.2136 val_ppl=154.89
+2026-04-17 19:53:19,360 | INFO | [SSM] epoch=4 step=100/176 loss=5.0874
+2026-04-17 19:53:21,829 | INFO | [SSM] epoch=4 train_loss=5.0679 val_ppl=152.23
+2026-04-17 19:53:24,855 | INFO | [SSM] epoch=5 step=100/176 loss=4.9737
+2026-04-17 19:53:27,326 | INFO | [SSM] epoch=5 train_loss=4.9554 val_ppl=154.10
+2026-04-17 19:53:30,351 | INFO | [SSM] epoch=6 step=100/176 loss=4.8757
+2026-04-17 19:53:32,822 | INFO | [SSM] epoch=6 train_loss=4.8630 val_ppl=155.26
+2026-04-17 19:53:35,852 | INFO | [SSM] epoch=7 step=100/176 loss=4.7899
+2026-04-17 19:53:38,324 | INFO | [SSM] epoch=7 train_loss=4.7804 val_ppl=157.17
+2026-04-17 19:53:41,358 | INFO | [SSM] epoch=8 step=100/176 loss=4.7162
+2026-04-17 19:53:43,839 | INFO | [SSM] epoch=8 train_loss=4.7078 val_ppl=161.01
+2026-04-17 19:53:46,873 | INFO | [SSM] epoch=9 step=100/176 loss=4.6491
+2026-04-17 19:53:49,351 | INFO | [SSM] epoch=9 train_loss=4.6446 val_ppl=161.69
+2026-04-17 19:53:49,352 | INFO | [SSM] early stop at epoch 9 best_val_ppl=152.23
+2026-04-17 19:53:49,374 | INFO | saved checkpoint: outputs\checkpoints\task2_ssm.pt
+2026-04-17 19:53:56,317 | INFO | evaluation perplexity: 152.23
+2026-04-17 19:54:00,364 | INFO | finished task2 run

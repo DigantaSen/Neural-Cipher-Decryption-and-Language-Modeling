@@ -1,0 +1,39 @@
+data:
+  plain_path: data/plain.txt
+  cipher_path: data/cipher_00.txt
+  max_lines: 25000
+  val_ratio: 0.1
+  seed: 42
+model:
+  embed_dim: 192
+  hidden_dim: 768
+  num_layers: 2
+  dropout: 0.2
+train:
+  epochs: 100
+  batch_size: 256
+  num_workers: 0
+  lr: 0.0005
+  weight_decay: 0.00001
+  grad_clip: 1.0
+  label_smoothing: 0.1
+  log_every: 50
+  early_stop_patience: 20
+  seq_len: 256
+  stride: 96
+  infer_stride: 64
+  lr_patience: 5
+  min_lr: 0.000001
+eval:
+  sample_count: 3
+  max_preview_chars: 200
+runtime:
+  output_dir: outputs
+  checkpoints_dir: outputs/checkpoints
+  results_dir: outputs/results
+  checkpoint_name: task1_lstm.pt
+  metrics_name: task1_lstm_metrics.json
+  use_wandb: true
+  wandb_project: inlp-assignment3-task1
+  wandb_name: null
+  hf_repo_id: "digantasen/inlp-assignment3-models"
